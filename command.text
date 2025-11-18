@@ -1,0 +1,7 @@
+echo "# node_basics" >> README.md
+git init
+git add .
+git commit -m "add POST, GET DELETE AMD UPDATE"
+git branch -M main
+git remote add origin https://github.com/NathanMbilinyi/node_basics.git
+git push -u origin main
